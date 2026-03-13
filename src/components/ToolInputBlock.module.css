@@ -1,0 +1,56 @@
+.label {
+  display: block;
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+.labelEn {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #171717;
+}
+
+.labelAr {
+  display: block;
+  font-size: 0.8125rem;
+  color: #737373;
+  margin-top: 2px;
+}
+
+.input {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto 16px;
+  display: block;
+  padding: 12px 14px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  resize: vertical;
+  min-height: 56px;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #16a34a;
+  box-shadow: 0 0 0 2px rgba(22, 163, 74, 0.15);
+}
+
+.input::placeholder {
+  color: #a3a3a3;
+}
+
+.generateIcon {
+  margin-right: 6px;
+}
+
+.hint {
+  margin: 14px 0 0;
+  font-size: 0.8125rem;
+  color: #737373;
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+}

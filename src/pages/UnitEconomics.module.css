@@ -1,0 +1,656 @@
+/* Unit Economics page */
+.topBar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.8125rem;
+  color: #737373;
+}
+
+.breadcrumbLink {
+  color: #16a34a;
+  text-decoration: none;
+}
+
+.breadcrumbLink:hover {
+  text-decoration: underline;
+}
+
+.breadcrumbSep {
+  color: #a3a3a3;
+  user-select: none;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #f5f5f5;
+  color: #404040;
+  font-size: 1.25rem;
+  text-decoration: none;
+  margin-left: auto;
+  transition: background 0.2s;
+}
+
+.backLink:hover {
+  background: #e5e5e5;
+  color: #171717;
+}
+
+.pageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.titleBlock {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.titleIcon {
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.pageTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #171717;
+  margin: 0 0 4px 0;
+}
+
+.pageTitleAr {
+  font-size: 0.9375rem;
+  color: #737373;
+  margin: 0 0 8px 0;
+}
+
+.pageDesc {
+  font-size: 0.875rem;
+  color: #525252;
+  margin: 0;
+  max-width: 560px;
+}
+
+.statusBadge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.statusDone {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #16a34a;
+}
+
+.statusCompleted {
+  font-size: 0.8125rem;
+  color: #737373;
+}
+
+.dashboardTitle {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #525252;
+  letter-spacing: 0.04em;
+  margin: 0 0 16px 0;
+}
+
+.metricsRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 900px) {
+  .metricsRow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .metricsRow {
+    grid-template-columns: 1fr;
+  }
+}
+
+.metricCardDark {
+  background: #404040;
+  color: #fff;
+  border-radius: 12px;
+  padding: 16px 20px;
+}
+
+.metricLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+  opacity: 0.9;
+}
+
+.metricValueGreen {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #86efac;
+}
+
+.metricValueOrange {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fdba74;
+}
+
+.targetsRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 900px) {
+  .targetsRow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.targetCard {
+  background: #dcfce7;
+  border: 1px solid #bbf7d0;
+  border-radius: 10px;
+  padding: 12px 16px;
+}
+
+.targetHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #166534;
+  margin-bottom: 4px;
+}
+
+.targetIcon {
+  font-size: 1rem;
+}
+
+.targetCheck {
+  color: #16a34a;
+  font-weight: 700;
+}
+
+.targetValue {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #171717;
+}
+
+.targetGoal {
+  font-size: 0.7rem;
+  color: #737373;
+  margin-top: 2px;
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 28px;
+  align-items: start;
+}
+
+@media (max-width: 1024px) {
+  .contentGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.section {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+}
+
+.sectionTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #171717;
+  margin: 0 0 4px 0;
+}
+
+.sectionSub {
+  font-size: 0.8125rem;
+  color: #737373;
+  margin: 0 0 12px 0;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.cogsTotal {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #dc2626;
+}
+
+.inputRow {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.inputNum {
+  width: 120px;
+  padding: 8px 12px;
+  border: 1px solid #d4d4d4;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+}
+
+.inputNum:focus {
+  outline: none;
+  border-color: #16a34a;
+}
+
+.autoField {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.autoLabel {
+  font-size: 0.75rem;
+  color: #737373;
+}
+
+.autoValue {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #171717;
+}
+
+.cogsList,
+.channelList {
+  list-style: none;
+  margin: 0 0 10px 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cogsItem,
+.channelItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cogsName,
+.channelName {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 10px;
+  border: 1px solid #d4d4d4;
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+
+.cogsAmount {
+  width: 90px;
+  padding: 6px 10px;
+  border: 1px solid #d4d4d4;
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+
+.channelCac,
+.channelPct {
+  width: 70px;
+  padding: 6px 8px;
+  border: 1px solid #d4d4d4;
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+
+.removeBtn {
+  width: 28px;
+  height: 28px;
+  border: none;
+  background: #f5f5f5;
+  color: #737373;
+  font-size: 1.25rem;
+  cursor: pointer;
+  border-radius: 6px;
+  line-height: 1;
+}
+
+.removeBtn:hover {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.addDashed {
+  padding: 8px 14px;
+  font-size: 0.8125rem;
+  color: #16a34a;
+  background: transparent;
+  border: 1px dashed #86efac;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.addDashed:hover {
+  background: #f0fdf4;
+}
+
+.grossBarWrap {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #e5e5e5;
+}
+
+.grossBarLabel {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #404040;
+  margin-bottom: 6px;
+}
+
+.grossBarTrack {
+  height: 10px;
+  background: #e5e5e5;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.grossBarFill {
+  height: 100%;
+  background: #16a34a;
+  border-radius: 5px;
+  transition: width 0.2s;
+}
+
+.grossBarPct {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #16a34a;
+  margin-bottom: 6px;
+}
+
+.grossBarDetail {
+  display: flex;
+  gap: 16px;
+  font-size: 0.8125rem;
+}
+
+.profitLabel {
+  color: #16a34a;
+}
+
+.cogsLabel {
+  color: #737373;
+}
+
+.blendedCac {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #171717;
+  margin-bottom: 12px;
+}
+
+.channelBar {
+  display: flex;
+  height: 12px;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 12px;
+}
+
+.channelBarSeg {
+  min-width: 4px;
+  transition: width 0.2s;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.fieldGroup label {
+  font-size: 0.75rem;
+  color: #525252;
+}
+
+.ltvBlock {
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ltvValue {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #16a34a;
+}
+
+.formula {
+  font-size: 0.75rem;
+  color: #737373;
+  margin: 12px 0 0 0;
+  font-family: ui-monospace, monospace;
+}
+
+.notesArea {
+  width: 100%;
+  min-height: 80px;
+  padding: 10px 12px;
+  border: 1px solid #d4d4d4;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.notesArea:focus {
+  outline: none;
+  border-color: #16a34a;
+}
+
+.autoOutput {
+  background: #fafafa;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 16px 20px;
+}
+
+.autoOutputHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.autoOutputTitle {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: #171717;
+  margin: 0;
+}
+
+.copyBtn {
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #16a34a;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.copyBtn:hover {
+  background: #dcfce7;
+}
+
+.autoOutputTitleAr {
+  font-size: 0.75rem;
+  color: #737373;
+  margin: 0 0 8px 0;
+}
+
+.autoOutputText {
+  font-size: 0.875rem;
+  color: #404040;
+  margin: 0;
+  word-break: break-word;
+}
+
+.aiBlock {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e5e5;
+}
+
+.generateAiBtn {
+  padding: 8px 14px;
+  background: #16a34a;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.generateAiBtn:hover:not(:disabled) {
+  background: #15803d;
+}
+
+.generateAiBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.aiSummary {
+  font-size: 0.8125rem;
+  color: #404040;
+  line-height: 1.5;
+  margin: 10px 0 0 0;
+  white-space: pre-wrap;
+}
+
+.guideSidebar {
+  position: sticky;
+  top: 24px;
+  background: #fafafa;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.guideTitle {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #171717;
+  margin: 0 0 2px 0;
+  letter-spacing: 0.05em;
+}
+
+.guideTitleAr {
+  font-size: 0.75rem;
+  color: #737373;
+  margin: 0 0 14px 0;
+}
+
+.guideBlock {
+  margin-bottom: 14px;
+}
+
+.guideBlockTitle {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #525252;
+  margin: 0 0 6px 0;
+  letter-spacing: 0.04em;
+}
+
+.guideText,
+.guideTextAr {
+  font-size: 0.8125rem;
+  color: #404040;
+  margin: 0;
+  line-height: 1.45;
+}
+
+.guideTextAr {
+  color: #737373;
+  margin-top: 4px;
+}
+
+.guideList {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.8125rem;
+  color: #404040;
+  line-height: 1.5;
+}
+
+.proTip {
+  background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+  border: 1px solid #a7f3d0;
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: 14px;
+}
+
+.proTipTitle {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #065f46;
+  margin: 0 0 6px 0;
+}
+
+.proTip p {
+  font-size: 0.8125rem;
+  color: #047857;
+  margin: 0;
+  line-height: 1.45;
+}

@@ -1,0 +1,135 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--container-padding);
+  padding-left: max(var(--container-padding), env(safe-area-inset-left));
+  padding-right: max(var(--container-padding), env(safe-area-inset-right));
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.logoText {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--text-primary);
+}
+
+.logoDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.proBadge {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  margin-left: 2px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav a {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  transition: color 0.2s;
+}
+
+.nav a:hover {
+  color: var(--text-secondary);
+}
+
+.exploreDemo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent) !important;
+}
+
+.exploreDemo:hover {
+  color: var(--accent-hover) !important;
+}
+
+.demoDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  flex-shrink: 0;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--touch-min);
+  padding: 10px 20px;
+  background: var(--accent);
+  color: #000;
+  font-weight: 600;
+  font-size: 0.875rem;
+  border-radius: var(--radius);
+  transition: background 0.2s;
+}
+
+.cta:hover {
+  background: var(--accent-hover);
+  color: #000;
+}
+
+@media (max-width: 1024px) {
+  .nav {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+  }
+
+  .cta {
+    padding: 10px 16px;
+    font-size: 0.8125rem;
+  }
+
+  .logoText {
+    font-size: 1.125rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .cta {
+    padding: 10px 12px;
+    font-size: 0.75rem;
+  }
+
+  .proBadge {
+    font-size: 0.6875rem;
+    padding: 3px 6px;
+  }
+}

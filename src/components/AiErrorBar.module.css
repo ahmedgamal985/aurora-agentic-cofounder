@@ -1,0 +1,9 @@
+.root {
+  margin: 0 0 16px 0;
+  padding: 10px 14px;
+  font-size: 0.875rem;
+  color: #b91c1c;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 8px;
+}

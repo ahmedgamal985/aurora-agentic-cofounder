@@ -1,0 +1,381 @@
+/* Mentor Matching — real mentor community, rates, free offers */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.8125rem;
+  color: #737373;
+  margin-bottom: 16px;
+}
+
+.breadcrumbLink {
+  color: #16a34a;
+  text-decoration: none;
+}
+
+.breadcrumbLink:hover {
+  text-decoration: underline;
+}
+
+.breadcrumbSep {
+  color: #a3a3a3;
+  user-select: none;
+}
+
+.pageHeader {
+  margin-bottom: 24px;
+}
+
+.pageTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #171717;
+  margin: 0 0 4px 0;
+}
+
+.pageTitleAr {
+  font-size: 0.9375rem;
+  color: #7c3aed;
+  margin: 0 0 8px 0;
+}
+
+.pageDesc {
+  font-size: 0.875rem;
+  color: #525252;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.filterLabel {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #525252;
+}
+
+.filterBtn,
+.filterBtnActive {
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid #e5e5e5;
+  background: #fff;
+  color: #525252;
+}
+
+.filterBtn:hover {
+  background: #f5f5f5;
+  border-color: #d4d4d4;
+}
+
+.filterBtnActive {
+  background: #7c3aed;
+  border-color: #7c3aed;
+  color: #fff;
+}
+
+.freeOnly {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+  color: #525252;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.freeOnly input {
+  accent-color: #7c3aed;
+}
+
+.mentorGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.mentorCard {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.mentorCard:hover {
+  border-color: #c4b5fd;
+  box-shadow: 0 4px 16px rgba(124, 58, 237, 0.08);
+}
+
+.mentorCardHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.mentorAvatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.875rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.mentorNameBlock {
+  flex: 1;
+  min-width: 0;
+}
+
+.mentorName {
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: #171717;
+  margin: 0 0 2px 0;
+}
+
+.mentorTitle {
+  font-size: 0.8125rem;
+  color: #525252;
+  margin: 0 0 6px 0;
+  line-height: 1.3;
+}
+
+.roleBadge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.roleBadge[data-role='mentor'] {
+  background: #ede9fe;
+  color: #5b21b6;
+}
+
+.roleBadge[data-role='expert'] {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.roleBadge[data-role='investor'] {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.mentorBio {
+  font-size: 0.875rem;
+  color: #404040;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.mentorExpertise {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.expertiseTag {
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  background: #f5f5f5;
+  border-radius: 6px;
+  color: #525252;
+}
+
+.mentorMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.8125rem;
+  color: #737373;
+}
+
+.rate {
+  font-weight: 700;
+  color: #16a34a;
+}
+
+.rate:first-letter {
+  color: #15803d;
+}
+
+.freeOffer {
+  font-size: 0.8125rem;
+  padding: 8px 12px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  color: #166534;
+  font-weight: 500;
+}
+
+.requestBtn {
+  padding: 10px 16px;
+  background: #7c3aed;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.requestBtn:hover:not(:disabled) {
+  background: #6d28d9;
+}
+
+.requestBtn:disabled {
+  opacity: 0.8;
+  cursor: default;
+}
+
+/* AI section */
+.aiSection {
+  margin-top: 8px;
+  border: 1px solid #e9d5ff;
+  border-radius: 12px;
+  background: #faf5ff;
+  overflow: hidden;
+}
+
+.aiSectionToggle {
+  width: 100%;
+  padding: 14px 18px;
+  text-align: left;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #5b21b6;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.aiSectionToggle:hover {
+  background: rgba(124, 58, 237, 0.08);
+}
+
+.aiSectionContent {
+  padding: 0 18px 18px 18px;
+}
+
+.aiHint {
+  font-size: 0.8125rem;
+  color: #525252;
+  margin: 0 0 16px 0;
+  line-height: 1.4;
+}
+
+.aiBlock {
+  margin-bottom: 20px;
+}
+
+.aiBlock:last-child {
+  margin-bottom: 0;
+}
+
+.aiBlockTitle {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: #171717;
+  margin: 0 0 8px 0;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 72px;
+  padding: 10px 14px;
+  border: 1px solid #d4d4d4;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  font-family: inherit;
+  margin-bottom: 10px;
+  resize: vertical;
+}
+
+.btn {
+  padding: 10px 18px;
+  background: #7c3aed;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.btn:hover:not(:disabled) {
+  background: #6d28d9;
+}
+
+.btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.savedList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.savedCard {
+  padding: 12px 16px;
+  background: #fff;
+  border: 1px solid #e9d5ff;
+  border-radius: 10px;
+}
+
+.savedNeed {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #6d28d9;
+  margin: 0 0 6px 0;
+}
+
+.savedPitch {
+  font-size: 0.875rem;
+  color: #404040;
+  line-height: 1.5;
+  margin: 0 0 8px 0;
+  white-space: pre-wrap;
+}
+
+.savedRemove {
+  font-size: 0.75rem;
+  color: #dc2626;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.savedRemove:hover {
+  text-decoration: underline;
+}

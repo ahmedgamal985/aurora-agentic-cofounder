@@ -1,0 +1,121 @@
+.section {
+  padding: var(--section-padding-y) var(--container-padding);
+  background: var(--bg-secondary);
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+@media (max-width: 640px) {
+  .section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  .title {
+    font-size: clamp(1.5rem, 5vw, 2.5rem);
+    margin-bottom: 24px;
+  }
+
+  .question {
+    padding: 16px 18px;
+    font-size: 0.9375rem;
+  }
+
+  .answer {
+    padding: 0 18px 16px 18px;
+    font-size: 0.875rem;
+  }
+
+  .icon {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+  }
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+  font-family: monospace;
+}
+
+.title {
+  text-align: center;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 32px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.item {
+  background: var(--bg-card-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.question {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 20px;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.question:hover {
+  background: rgba(255,255,255,0.03);
+}
+
+.icon {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.item[data-open="true"] .icon {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #000;
+}
+
+.closeIcon {
+  font-weight: 300;
+}
+
+.plusIcon {
+  font-weight: 300;
+}
+
+.answer {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  padding: 0 20px 18px 20px;
+}
+

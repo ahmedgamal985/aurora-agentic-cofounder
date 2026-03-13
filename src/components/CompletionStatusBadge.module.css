@@ -1,0 +1,55 @@
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+.badge[data-status="completed"] {
+  color: #16a34a;
+}
+
+.statusDone {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #16a34a;
+}
+
+.statusCompleted {
+  font-size: 0.8125rem;
+  color: #737373;
+}
+
+.badge[data-status="in-progress"] {
+  align-items: center;
+  gap: 10px;
+}
+
+.statusInProgress {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #ca8a04;
+}
+
+.statusInProgressAr {
+  font-size: 0.75rem;
+  color: #737373;
+}
+
+.markDoneBtn {
+  padding: 6px 12px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #16a34a;
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.markDoneBtn:hover {
+  background: #dcfce7;
+  border-color: #22c55e;
+}

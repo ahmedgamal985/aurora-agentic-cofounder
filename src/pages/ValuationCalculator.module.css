@@ -1,0 +1,503 @@
+/* Valuation Calculator page */
+.topBar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.8125rem;
+  color: #737373;
+}
+
+.breadcrumbLink {
+  color: #16a34a;
+  text-decoration: none;
+}
+
+.breadcrumbLink:hover {
+  text-decoration: underline;
+}
+
+.breadcrumbSep {
+  color: #a3a3a3;
+  user-select: none;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #f5f5f5;
+  color: #404040;
+  font-size: 1.25rem;
+  text-decoration: none;
+  transition: background 0.2s;
+  margin-left: auto;
+}
+
+.backLink:hover {
+  background: #e5e5e5;
+  color: #171717;
+}
+
+.pageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.titleBlock {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.titleIcon {
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.pageTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #171717;
+  margin: 0 0 4px 0;
+}
+
+.pageTitleAr {
+  font-size: 0.9375rem;
+  color: #737373;
+  margin: 0 0 6px 0;
+}
+
+.pageDesc {
+  font-size: 0.9375rem;
+  color: #404040;
+  margin: 0;
+  line-height: 1.4;
+  max-width: 560px;
+}
+
+.doneBadge {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #16a34a;
+  flex-shrink: 0;
+}
+
+.doneCheck {
+  margin-left: 2px;
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 32px;
+  align-items: start;
+  min-width: 0;
+}
+
+.mainContent {
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+.rangeCard {
+  background: #404040;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.rangeLabel {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.8);
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+
+.rangeValue {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #facc15;
+  line-height: 1.1;
+}
+
+.rangeSub {
+  font-size: 0.8125rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 6px;
+}
+
+.methodsRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.methodCardBlue,
+.methodCardPurple,
+.methodCardGreen {
+  border-radius: 10px;
+  padding: 16px;
+  text-align: center;
+  border: 1px solid transparent;
+}
+
+.methodCardBlue {
+  background: rgba(59, 130, 246, 0.12);
+  border-color: rgba(59, 130, 246, 0.25);
+}
+
+.methodCardPurple {
+  background: rgba(147, 51, 234, 0.1);
+  border-color: rgba(147, 51, 234, 0.25);
+}
+
+.methodCardGreen {
+  background: rgba(22, 163, 74, 0.12);
+  border-color: rgba(22, 163, 74, 0.25);
+}
+
+.methodValue {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.methodCardBlue .methodValue { color: #2563eb; }
+.methodCardPurple .methodValue { color: #7c3aed; }
+.methodCardGreen .methodValue { color: #16a34a; }
+
+.methodSub {
+  font-size: 0.75rem;
+  color: #737373;
+}
+
+.inputsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.inputLabel {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #404040;
+}
+
+.input {
+  padding: 10px 12px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #16a34a;
+}
+
+.inputReadOnly {
+  padding: 10px 12px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  background: #fafafa;
+  color: #171717;
+  font-weight: 600;
+}
+
+.section {
+  margin-bottom: 20px;
+}
+
+.sectionTitle {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: #171717;
+  margin: 0 0 8px 0;
+}
+
+.textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 12px 14px;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.textarea:focus {
+  outline: none;
+  border-color: #16a34a;
+}
+
+.insightBlock {
+  background: #fafafa;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin-bottom: 24px;
+}
+
+.insightTitle {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #171717;
+  margin: 0 0 8px 0;
+}
+
+.insightText {
+  font-size: 0.875rem;
+  color: #404040;
+  margin: 0;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.autoOutput {
+  background: rgba(22, 163, 74, 0.06);
+  border: 1px solid rgba(22, 163, 74, 0.2);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.autoOutputHeader {
+  margin-bottom: 12px;
+}
+
+.autoOutputTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #16a34a;
+  margin: 0 0 2px 0;
+}
+
+.autoOutputTitleAr {
+  font-size: 0.8125rem;
+  color: #737373;
+  margin: 0;
+}
+
+.summaryBox {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+
+.summaryText {
+  font-size: 0.9375rem;
+  color: #171717;
+  margin: 0 0 12px 0;
+  line-height: 1.5;
+}
+
+.summaryActions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.copyBtn {
+  padding: 8px 14px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #404040;
+  background: #f5f5f5;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.copyBtn:hover {
+  background: #e5e5e5;
+}
+
+.generateBtn {
+  padding: 8px 14px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #fff;
+  background: #16a34a;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.generateBtn:hover:not(:disabled) {
+  background: #15803d;
+}
+
+.generateBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Guide sidebar */
+.guideSidebar {
+  position: sticky;
+  top: 24px;
+}
+
+.guideTitle {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #171717;
+  margin: 0 0 2px 0;
+}
+
+.guideTitleAr {
+  font-size: 0.75rem;
+  color: #737373;
+  margin: 0 0 16px 0;
+}
+
+.guideBlock {
+  margin-bottom: 20px;
+}
+
+.guideBlockTitle {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #16a34a;
+  letter-spacing: 0.03em;
+  margin: 0 0 6px 0;
+}
+
+.guideText,
+.guideTextAr {
+  font-size: 0.8125rem;
+  color: #404040;
+  margin: 0;
+  line-height: 1.45;
+}
+
+.guideTextAr {
+  color: #737373;
+  margin-top: 4px;
+}
+
+.guideList {
+  font-size: 0.8125rem;
+  color: #404040;
+  margin: 0;
+  padding-left: 18px;
+  line-height: 1.6;
+}
+
+.exampleBlock {
+  margin-bottom: 16px;
+}
+
+.exampleTitle {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #737373;
+  letter-spacing: 0.04em;
+  margin: 0 0 6px 0;
+}
+
+.examplePre {
+  font-size: 0.7rem;
+  color: #525252;
+  background: #fafafa;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin: 0;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.proTip {
+  background: rgba(22, 163, 74, 0.08);
+  border: 1px solid rgba(22, 163, 74, 0.2);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+}
+
+.proTipTitle {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #16a34a;
+  margin: 0 0 6px 0;
+}
+
+.proTip p {
+  font-size: 0.8125rem;
+  color: #404040;
+  margin: 0;
+  line-height: 1.45;
+}
+
+.demoMode {
+  background: #f0fdf4;
+  border: 1px solid rgba(22, 163, 74, 0.25);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+
+.demoModeTitle {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #16a34a;
+  margin: 0 0 6px 0;
+}
+
+.demoMode p {
+  font-size: 0.8125rem;
+  color: #404040;
+  margin: 0;
+  line-height: 1.45;
+}
+
+@media (max-width: 1024px) {
+  .contentGrid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .guideSidebar {
+    position: static;
+  }
+}
+
+@media (max-width: 900px) {
+  .methodsRow {
+    grid-template-columns: 1fr;
+  }
+
+  .inputsGrid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,121 @@
+/* Women Founders Hub — overview and 3 cards */
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.8125rem;
+  color: #737373;
+  margin-bottom: 16px;
+}
+
+.breadcrumbLink {
+  color: #16a34a;
+  text-decoration: none;
+}
+
+.breadcrumbLink:hover {
+  text-decoration: underline;
+}
+
+.breadcrumbSep {
+  color: #a3a3a3;
+  user-select: none;
+}
+
+.pageHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.pageIcon {
+  font-size: 2.5rem;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.pageTitle {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #171717;
+  margin: 0 0 4px 0;
+}
+
+.pageTitleAr {
+  font-size: 0.9375rem;
+  color: #7c3aed;
+  margin: 0 0 8px 0;
+}
+
+.pageSubtitle {
+  font-size: 0.9375rem;
+  color: #404040;
+  margin: 0;
+  line-height: 1.45;
+  max-width: 560px;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+.hubCard {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 16px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+
+.hubCard:hover {
+  border-color: #c4b5fd;
+  box-shadow: 0 8px 24px rgba(124, 58, 237, 0.12);
+  transform: translateY(-2px);
+}
+
+.hubCardIcon {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.hubCardTitle {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #171717;
+  margin: 0;
+}
+
+.hubCardTitleAr {
+  font-size: 0.8125rem;
+  color: #737373;
+  margin: 0;
+}
+
+.hubCardDesc {
+  font-size: 0.875rem;
+  color: #525252;
+  line-height: 1.45;
+  margin: 0;
+  flex: 1;
+}
+
+.hubCardCta {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #7c3aed;
+}
+
+@media (max-width: 768px) {
+  .cardGrid {
+    grid-template-columns: 1fr;
+  }
+}
