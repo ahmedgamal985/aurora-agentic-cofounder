@@ -17,7 +17,7 @@
 
 <br />
 
-[**Explore repo**](https://github.com/ahmedgamal985/aurora-agentic-cofounder) · [**Report Bug**](https://github.com/ahmedgamal985/aurora-agentic-cofounder/issues) · [**Request Feature**](https://github.com/ahmedgamal985/aurora-agentic-cofounder/issues)
+[**Live demo**](https://aurora-agentic-cofounder--ahmedelkholy312.replit.app) · [**Explore repo**](https://github.com/ahmedgamal985/aurora-agentic-cofounder) · [**Report Bug**](https://github.com/ahmedgamal985/aurora-agentic-cofounder/issues) · [**Request Feature**](https://github.com/ahmedgamal985/aurora-agentic-cofounder/issues)
 
 </div>
 
@@ -122,6 +122,8 @@ npm run preview   # preview production build
 ```
 
 ### Deploy free (no card — Replit or Glitch)
+
+**Try it live:** [aurora-agentic-cofounder.replit.app](https://aurora-agentic-cofounder--ahmedelkholy312.replit.app)
 
 No credit card needed. One app = frontend + backend on one URL.
 
