@@ -121,6 +121,30 @@ npm run build
 npm run preview   # preview production build
 ```
 
+### Deploy free (no card — Replit or Glitch)
+
+No credit card needed. One app = frontend + backend on one URL.
+
+**Option A — Replit**
+
+1. Go to [replit.com](https://replit.com) and sign up (free, no card).
+2. Click **Create Repl** → **Import from GitHub**.
+3. Paste: `https://github.com/ahmedgamal985/aurora-agentic-cofounder`
+4. After import, the run command is already set (see `.replit`): `npm install && npm run build && npm start`.
+5. Click **Run**. When it finishes, open the **Webview** tab or the generated URL (e.g. `https://aurora-agentic-cofounder.<your-username>.repl.co`).
+6. (Optional) Use **Secrets** to add `DEEPINFRA_API_KEY` for AI when users don’t use BYOK.
+7. For a stable public link: **Deploy** → **Deploy** to get a permanent URL.
+
+**Option B — Glitch**
+
+1. Go to [glitch.com](https://glitch.com) and sign up (free, no card).
+2. **New project** → **Import from GitHub**.
+3. Paste: `https://github.com/ahmedgamal985/aurora-agentic-cofounder`
+4. In Glitch, set the **Start script** to: `npm run build:and:start` (or in **Tools** → **Console** you can run it once; Glitch usually runs `npm start` by default, so click **Show** → **Change Start Command** and enter `npm run build:and:start`).
+5. Glitch will assign a URL like `https://<project-name>.glitch.me`. Open it to use the app.
+
+On both Replit and Glitch the app may “sleep” after inactivity; the first visit after that might take 30–60 seconds to wake up. No card required.
+
 ---
 
 ## 📁 Project structure

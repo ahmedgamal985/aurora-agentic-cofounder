@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite",
     "server": "node server/index.js",
+    "start": "node server/index.js",
+    "build:and:start": "npm run build && node server/index.js",
     "dev:all": "node server/index.js & vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview"

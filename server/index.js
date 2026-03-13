@@ -1777,10 +1777,21 @@ Output valid JSON only, no markdown.`
   }
 })
 
+// Production: serve frontend build and SPA fallback (so one deployment = 100% working)
+const distPath = path.join(projectRoot, 'dist')
+if (fs.existsSync(distPath)) {
+  app.use(express.static(distPath))
+  app.get('*', (req, res, next) => {
+    if (req.path.startsWith('/api')) return next()
+    res.sendFile(path.join(distPath, 'index.html'))
+  })
+}
+
 const PORT = process.env.PORT || 3001
-app.listen(PORT, () => {
+app.listen(Number(PORT), '0.0.0.0', () => {
   const toolCount = Object.keys(FOUNDATION_TOOLS).length
   console.log(`Aurora Agentic Co-Founder AI server running at http://localhost:${PORT}`)
   console.log(`AI: BYOK (keys from app Settings). Optional .env: DEEPINFRA_API_KEY (fallback), PORT`)
   console.log(`Tools loaded: ${toolCount} (Foundation + Plan + BMC)`)
+  if (fs.existsSync(distPath)) console.log('Serving frontend from /dist')
 })
